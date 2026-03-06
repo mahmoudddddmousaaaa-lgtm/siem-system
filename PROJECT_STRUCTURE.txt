@@ -1,0 +1,84 @@
+SIEM System - Clean Project Structure
+======================================
+
+siem_system/
+│
+├── agents/                          # Data Collection Agents
+│   ├── network_agent.py             # Network traffic monitoring
+│   ├── windows_agent.py             # Windows event log monitoring
+│   ├── threat_intel_agent.py        # IP reputation checking
+│   └── __init__.py
+│
+├── core/                            # Core System Modules
+│   ├── agent_control.py             # Agent control system (NEW)
+│   ├── agent_manager.py             # Process management
+│   ├── analytics.py                 # Security analytics
+│   └── database.py                  # Database models
+│
+├── templates/                       # HTML Templates
+│   ├── dashboard.html
+│   ├── agents.html
+│   ├── analytics.html
+│   ├── network_logs.html
+│   ├── windows_logs.html
+│   ├── threat_intel.html
+│   ├── alerts.html
+│   └── login.html
+│
+├── static/                          # Static Assets
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       ├── agents.js
+│       └── dashboard.js
+│
+├── docs/                            # Documentation (ORGANIZED)
+│   ├── README.md                    # Documentation index
+│   ├── FINAL_SYSTEM_GUIDE.md        # Main guide ⭐
+│   ├── LAUNCHER_GUIDE.md            # Launcher reference
+│   ├── FIXES_APPLIED.md             # Technical changes
+│   ├── CLEANUP_SUMMARY.md           # Improvements
+│   └── (all other .md files)
+│
+├── agent_control/                   # Agent Control Files (Created at runtime)
+│   ├── network.json
+│   ├── windows.json
+│   └── threat_intel.json
+│
+├── app.py                           # Flask Dashboard Application
+├── LAUNCHER.py                      # GUI Launcher (Python/Tkinter)
+├── LAUNCHER.bat                     # Entry Point (Run this!)
+├── init_database.py                 # Database initialization
+├── cleanup_database.py              # Database cleanup utility
+├── README.md                        # Project README
+├── requirements.txt                 # Python dependencies
+└── siem.db                          # SQLite Database (Created at runtime)
+
+Batch Files (Quick Start Scripts)
+==================================
+├── LAUNCHER.bat                     # Main launcher
+├── INIT_DATABASE.bat                # Initialize database
+├── START_DASHBOARD.bat              # Start dashboard only
+├── START_NETWORK_AGENT.bat          # Start network agent only
+├── START_WINDOWS_AGENT.bat          # Start Windows agent only
+└── START_THREAT_INTEL_AGENT.bat     # Start threat intel only
+
+Key Points
+==========
+✓ All documentation in docs/
+✓ All agents in agents/
+✓ Core logic in core/
+✓ Web files in templates/ and static/
+✓ Clean root directory
+✓ No loose documentation files
+
+Entry Point
+===========
+LAUNCHER.bat → Opens GUI → Start All → System Running
+
+Documentation
+=============
+docs/FINAL_SYSTEM_GUIDE.md → Complete guide with everything you need
+
+Structure Status: CLEAN ✅
+Last Updated: 2025-12-24
